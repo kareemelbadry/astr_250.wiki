@@ -1,1 +1,1 @@
-![](https://xkcd.com/1597/)
+https://xkcd.com/1597/
